@@ -1,0 +1,30 @@
+a=int(input("Enter your number:"))
+num=a
+sa=str(a)
+l=len(sa)
+print(l)
+val=[]
+for i in range(0,l):
+    num=num//(10**(l-1))
+    mod=num%10
+    ans=mod*(10**(l-1))
+    print(ans)
+    val.append(ans)
+    num=a
+    l-=1
+print(val)
+for j in range(0,len(sa)):
+    if(val[j]==1):
+        print("I")
+    elif(val[j]==5):
+        print("V")
+    elif(val[j]==10):
+        print("X")
+    elif(val[j]==50):
+        print("L")
+    elif(val[j]==100):
+        print("C")
+    elif(val[j]==500):
+        print("D")
+    elif(val[j]==1000):
+        print("M")

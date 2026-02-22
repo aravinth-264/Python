@@ -1,0 +1,9 @@
+var1=["a","b","c"]
+var2=["d","e","f"]
+var3=["g","h","i"]
+var4=["j","k","l"]
+var5=["m","n","o"]
+var6=["p","q","r","s"]
+var7=["t","u","v"]
+var8=["w","x","y","z"]
+print(var1[0],var2[0])
